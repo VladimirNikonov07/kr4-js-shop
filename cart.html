@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Корзина товаров PULSE SPORT LAB.">
+  <meta name="theme-color" content="#171b16">
+  <title>Корзина — PULSE SPORT LAB</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Перейти к содержимому</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true">P</span><span class="logo__word">PULSE <small>SPORT LAB</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden>Меню</button>
+    <nav id="site-menu" class="site-nav" aria-label="Основная навигация"><ul class="site-nav__list"><li><a class="site-nav__link" href="index.html">Главная</a></li><li><a class="site-nav__link" href="catalog.html">Каталог</a></li><li><a class="site-nav__link" href="guide.html">Подбор экипировки</a></li><li><a class="site-nav__link" href="contacts.html">Контакты</a></li></ul></nav>
+    <a class="button button--small site-header__cta" href="cart.html" aria-current="page">Корзина <span data-cart-count>0</span></a>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+  <section class="page-intro"><div class="container">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="catalog.html">Каталог</a><span aria-hidden="true">/</span><span aria-current="page">Корзина</span></nav>
+    <h1>Корзина</h1>
+  </div></section>
+  <section class="section section--paper"><div class="container" id="cart">
+    <div class="order-summary" id="empty-cart"><h2>Корзина пока пуста</h2><p>Выберите экипировку в каталоге.</p><a href="catalog.html" class="button">В каталог</a></div>
+    <div class="order-layout cart-layout" id="filled-cart" hidden>
+      <div id="cart-lines"></div>
+      <aside class="order-summary">
+        <h2>Сумма заказа</h2>
+        <p id="subtotal"></p><p id="discount"></p><p class="product-card__price" id="total"></p>
+        <form id="promo-form" class="form-field">
+          <label for="promo">Промокод</label>
+          <input id="promo" placeholder="SPORT10" aria-describedby="promo-hint">
+          <small id="promo-hint">SPORT10 даёт скидку 10%. Очистите поле и нажмите «Применить», чтобы снять скидку.</small>
+          <button class="button button--outline" type="submit">Применить</button>
+        </form>
+        <p role="status" id="promo-status"></p>
+        <a class="button" href="order.html?from=cart">Оформить заявку</a>
+      </aside>
+    </div>
+    <p role="status" data-shop-status></p>
+  </div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__main">
+      <div class="site-footer__brand"><a class="logo logo--footer" href="index.html"><span class="logo__mark" aria-hidden="true">P</span><span class="logo__word">PULSE <small>SPORT LAB</small></span></a><p>Спортивная экипировка<br>для движения каждый день.</p></div>
+      <nav class="site-footer__column" aria-label="Покупателям"><h2>Покупателям</h2><a href="guide.html">Подбор экипировки</a><a href="order.html">Оставить заявку</a><a href="contacts.html#faq">Частые вопросы</a></nav>
+      <nav class="site-footer__column" aria-label="Каталог"><h2>Каталог</h2><a href="catalog.html">Все товары</a><a href="catalog.html?category=run">Бег</a><a href="catalog.html?category=train">Тренировки</a><a href="catalog.html?category=outdoor">Активный отдых</a></nav>
+      <div class="site-footer__contact"><h2>Нужна помощь с выбором?</h2><p>Напишите нам через форму обратной связи.</p><a class="site-footer__contact-link" href="contacts.html">Контакты <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="site-footer__bottom"><span>© 2026 PULSE SPORT LAB</span><a href="#main-content">Наверх ↑</a></div>
+  </div>
+</footer>
+<a class="back-to-top" href="#main-content" aria-label="Вернуться наверх">↑</a>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

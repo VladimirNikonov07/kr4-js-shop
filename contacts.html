@@ -16,7 +16,7 @@
     <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true">P</span><span class="logo__word">PULSE <small>SPORT LAB</small></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden>Меню</button>
     <nav id="site-menu" class="site-nav" aria-label="Основная навигация"><ul class="site-nav__list"><li><a class="site-nav__link" href="index.html">Главная</a></li><li><a class="site-nav__link" href="catalog.html">Каталог</a></li><li><a class="site-nav__link" href="guide.html">Подбор экипировки</a></li><li><a class="site-nav__link site-nav__link--active" href="contacts.html" aria-current="page">Контакты</a></li></ul></nav>
-    <a class="button button--small site-header__cta" href="order.html">Оставить заявку</a>
+    <a class="button button--small site-header__cta" href="cart.html">Корзина <span data-cart-count>0</span></a>
   </div>
 </header>
 <main id="main-content" tabindex="-1">
@@ -30,13 +30,13 @@
     <div class="site-footer__main">
       <div class="site-footer__brand"><a class="logo logo--footer" href="index.html"><span class="logo__mark" aria-hidden="true">P</span><span class="logo__word">PULSE <small>SPORT LAB</small></span></a><p>Спортивная экипировка<br>для движения каждый день.</p></div>
       <nav class="site-footer__column" aria-label="Покупателям"><h2>Покупателям</h2><a href="guide.html">Подбор экипировки</a><a href="order.html">Оставить заявку</a><a href="contacts.html#faq">Частые вопросы</a></nav>
-      <nav class="site-footer__column" aria-label="Каталог"><h2>Каталог</h2><a href="catalog.html">Все товары</a><a href="catalog.html#run">Бег</a><a href="catalog.html#train">Тренировки</a><a href="catalog.html#outdoor">Активный отдых</a></nav>
+      <nav class="site-footer__column" aria-label="Каталог"><h2>Каталог</h2><a href="catalog.html">Все товары</a><a href="catalog.html?category=run">Бег</a><a href="catalog.html?category=train">Тренировки</a><a href="catalog.html?category=outdoor">Активный отдых</a></nav>
       <div class="site-footer__contact"><h2>Нужна помощь с выбором?</h2><p>Напишите нам через форму обратной связи.</p><a class="site-footer__contact-link" href="contacts.html">Контакты <span aria-hidden="true">↗</span></a></div>
     </div>
     <div class="site-footer__bottom"><span>© 2026 PULSE SPORT LAB</span><a href="#main-content">Наверх ↑</a></div>
   </div>
 </footer>
 <a class="back-to-top" href="#main-content" aria-label="Вернуться наверх">↑</a>
-<script src="js/main.js" defer></script>
+<script type="module" src="js/main.js"></script>
 </body>
 </html>

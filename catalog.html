@@ -16,106 +16,54 @@
     <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true">P</span><span class="logo__word">PULSE <small>SPORT LAB</small></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden>Меню</button>
     <nav id="site-menu" class="site-nav" aria-label="Основная навигация"><ul class="site-nav__list"><li><a class="site-nav__link" href="index.html">Главная</a></li><li><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li><li><a class="site-nav__link" href="guide.html">Подбор экипировки</a></li><li><a class="site-nav__link" href="contacts.html">Контакты</a></li></ul></nav>
-    <a class="button button--small site-header__cta" href="order.html">Оставить заявку</a>
+    <a class="button button--small site-header__cta" href="cart.html">Корзина <span data-cart-count>0</span></a>
   </div>
 </header>
 <main id="main-content" tabindex="-1">
   <section class="page-intro"><div class="container"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Каталог</span></nav><h1>Каталог спортивных товаров</h1><p>Выберите экипировку для тренировок, бега и активного отдыха.</p></div></section>
-  <section class="section section--paper"><div class="container catalog-layout"><aside class="catalog-sidebar"><h2>Категории</h2><nav aria-label="Категории каталога"><a href="#run">Бег</a><a href="#train">Тренировки</a><a href="#outdoor">Активный отдых</a><a href="#recovery">Восстановление</a></nav>
-<div class="catalog-filter form-field" hidden><label for="category-filter">Показать товары</label><select id="category-filter"><option value="">Все категории</option><option value="run">Бег</option><option value="train">Тренировки</option><option value="outdoor">Активный отдых</option><option value="recovery">Восстановление</option></select><p id="filter-result" role="status"></p></div></aside><div class="catalog-content"><section class="product-group" id="run"><div class="section-heading"><div><h2>Бег</h2><p class="section-heading__note">Одежда и обувь для пробежек</p></div><span class="product-group__count">2 товара</span></div><div class="product-grid"><article class="product-card">
-      <a class="product-card__media" href="product.html"><span class="product-card__badge">Популярное</span><img class="product-card__image" src="images/running-shoes.webp" srcset="images/running-shoes-360.webp 360w, images/running-shoes.webp 750w" sizes="(min-width: 1024px) 280px, (min-width: 640px) 44vw, calc(100vw - 32px)" alt="Беговые кроссовки фиолетового цвета" width="750" height="1000" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Бег</p>
-        <h3 class="product-card__title"><a href="product.html">Беговые кроссовки</a></h3>
-        <p class="product-card__description">Лёгкая спортивная обувь для пробежек и ежедневной активности.</p>
-        <div class="product-card__bottom"><span class="product-card__price">8 990 ₽</span><a class="product-card__link" href="product.html">Подробнее <span aria-hidden="true">↗</span></a></div>
+  <section class="section section--paper">
+    <div class="container catalog-layout">
+      <aside class="catalog-sidebar">
+        <h2>Подбор товаров</h2>
+        <div class="form-field catalog-filter">
+          <label for="search">Название</label>
+          <input type="search" id="search" placeholder="Например, набор">
+          <label for="category-filter">Категория</label>
+          <select id="category-filter"><option value="">Все категории</option></select>
+          <label for="sort">Сортировка</label>
+          <select id="sort">
+            <option value="">По умолчанию</option>
+            <option value="price-asc">Сначала дешевле</option>
+            <option value="price-desc">Сначала дороже</option>
+            <option value="title">По названию А–Я</option>
+          </select>
+        </div>
+      </aside>
+      <div class="catalog-content">
+        <p id="filter-result" role="status"></p>
+        <div id="catalog-grid" class="product-grid"></div>
+        <div id="empty-result" class="order-summary" hidden>
+          <h2>Товары не найдены</h2>
+          <p>Попробуйте часть названия или выберите другую категорию.</p>
+          <button type="button" class="button" id="reset-filters">Сбросить фильтры</button>
+        </div>
+        <p role="status" data-shop-status></p>
       </div>
-    </article><article class="product-card">
-      <a class="product-card__media" href="order.html?product=%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%BA%D0%B0"><img class="product-card__image" src="images/sports-tshirt.webp" alt="Чёрная спортивная футболка" width="750" height="1000" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Бег и тренировки</p>
-        <h3 class="product-card__title"><a href="order.html?product=%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%BA%D0%B0">Спортивная футболка</a></h3>
-        <p class="product-card__description">Футболка для тренировок, бега и повседневной активности.</p>
-        <div class="product-card__bottom"><span class="product-card__price">1 590 ₽</span><a class="product-card__link" href="order.html?product=%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%BA%D0%B0">Оставить заявку <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </article></div></section><section class="product-group" id="train"><div class="section-heading"><div><h2>Тренировки</h2><p class="section-heading__note">Инвентарь для зала и игровых видов спорта</p></div><span class="product-group__count">4 товара</span></div><div class="product-grid"><article class="product-card">
-      <a class="product-card__media" href="order.html?product=%D0%9D%D0%B0%D0%B1%D0%BE%D1%80%20%D0%B3%D0%B0%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%B9"><img class="product-card__image" src="images/dumbbells.webp" alt="Набор разборных гантелей" width="1200" height="1600" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Силовые тренировки</p>
-        <h3 class="product-card__title"><a href="order.html?product=%D0%9D%D0%B0%D0%B1%D0%BE%D1%80%20%D0%B3%D0%B0%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%B9">Набор гантелей</a></h3>
-        <p class="product-card__description">Разборный набор для домашних силовых тренировок.</p>
-        <div class="product-card__bottom"><span class="product-card__price">4 990 ₽</span><a class="product-card__link" href="order.html?product=%D0%9D%D0%B0%D0%B1%D0%BE%D1%80%20%D0%B3%D0%B0%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%B9">Оставить заявку <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </article><article class="product-card">
-      <a class="product-card__media" href="order.html?product=%D0%9D%D0%B0%D0%B1%D0%BE%D1%80%20%D1%84%D0%B8%D1%82%D0%BD%D0%B5%D1%81-%D1%80%D0%B5%D0%B7%D0%B8%D0%BD%D0%BE%D0%BA"><img class="product-card__image" src="images/fitness-bands.webp" alt="Набор разноцветных фитнес-резинок" width="1086" height="1448" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Фитнес</p>
-        <h3 class="product-card__title"><a href="order.html?product=%D0%9D%D0%B0%D0%B1%D0%BE%D1%80%20%D1%84%D0%B8%D1%82%D0%BD%D0%B5%D1%81-%D1%80%D0%B5%D0%B7%D0%B8%D0%BD%D0%BE%D0%BA">Набор фитнес-резинок</a></h3>
-        <p class="product-card__description">Эластичные ленты для разминки и упражнений с сопротивлением.</p>
-        <div class="product-card__bottom"><span class="product-card__price">890 ₽</span><a class="product-card__link" href="order.html?product=%D0%9D%D0%B0%D0%B1%D0%BE%D1%80%20%D1%84%D0%B8%D1%82%D0%BD%D0%B5%D1%81-%D1%80%D0%B5%D0%B7%D0%B8%D0%BD%D0%BE%D0%BA">Оставить заявку <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </article><article class="product-card">
-      <a class="product-card__media" href="order.html?product=%D0%91%D0%BE%D0%BA%D1%81%D1%91%D1%80%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BF%D0%B5%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B8"><img class="product-card__image" src="images/boxing-gloves.webp" alt="Чёрные боксёрские перчатки" width="750" height="1000" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Единоборства</p>
-        <h3 class="product-card__title"><a href="order.html?product=%D0%91%D0%BE%D0%BA%D1%81%D1%91%D1%80%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BF%D0%B5%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B8">Боксёрские перчатки</a></h3>
-        <p class="product-card__description">Перчатки для тренировок по боксу и работе на мешке.</p>
-        <div class="product-card__bottom"><span class="product-card__price">2 990 ₽</span><a class="product-card__link" href="order.html?product=%D0%91%D0%BE%D0%BA%D1%81%D1%91%D1%80%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BF%D0%B5%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B8">Оставить заявку <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </article><article class="product-card">
-      <a class="product-card__media" href="order.html?product=%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BC%D1%8F%D1%87"><img class="product-card__image" src="images/football.webp" alt="Футбольный мяч белого цвета" width="750" height="1000" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Командные виды спорта</p>
-        <h3 class="product-card__title"><a href="order.html?product=%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BC%D1%8F%D1%87">Футбольный мяч</a></h3>
-        <p class="product-card__description">Мяч для тренировок, игр на поле и активного отдыха.</p>
-        <div class="product-card__bottom"><span class="product-card__price">2 490 ₽</span><a class="product-card__link" href="order.html?product=%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BC%D1%8F%D1%87">Оставить заявку <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </article></div></section><section class="product-group" id="outdoor"><div class="section-heading"><div><h2>Активный отдых</h2><p class="section-heading__note">Экипировка для занятий на улице и поездок</p></div><span class="product-group__count">3 товара</span></div><div class="product-grid"><article class="product-card">
-      <a class="product-card__media" href="order.html?product=%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0"><img class="product-card__image" src="images/windbreaker.webp" alt="Спортивная ветровка тёмного цвета" width="1500" height="2000" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Outdoor</p>
-        <h3 class="product-card__title"><a href="order.html?product=%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0">Спортивная ветровка</a></h3>
-        <p class="product-card__description">Лёгкая куртка для пробежек и занятий на открытом воздухе.</p>
-        <div class="product-card__bottom"><span class="product-card__price">3 990 ₽</span><a class="product-card__link" href="order.html?product=%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0">Оставить заявку <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </article><article class="product-card">
-      <a class="product-card__media" href="order.html?product=%D0%A2%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA"><img class="product-card__image" src="images/backpack.webp" alt="Тактический рюкзак защитного цвета" width="750" height="1000" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Outdoor</p>
-        <h3 class="product-card__title"><a href="order.html?product=%D0%A2%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA">Тактический рюкзак</a></h3>
-        <p class="product-card__description">Рюкзак для поездок, тренировок и прогулок на природе.</p>
-        <div class="product-card__bottom"><span class="product-card__price">4 990 ₽</span><a class="product-card__link" href="order.html?product=%D0%A2%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA">Оставить заявку <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </article><article class="product-card">
-      <a class="product-card__media" href="order.html?product=%D0%91%D1%83%D1%82%D1%8B%D0%BB%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%B2%D0%BE%D0%B4%D1%8B"><img class="product-card__image" src="images/water-bottle.webp" alt="Спортивная бутылка для воды" width="900" height="1200" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Аксессуары</p>
-        <h3 class="product-card__title"><a href="order.html?product=%D0%91%D1%83%D1%82%D1%8B%D0%BB%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%B2%D0%BE%D0%B4%D1%8B">Бутылка для воды</a></h3>
-        <p class="product-card__description">Многоразовая бутылка для воды во время тренировки и прогулки.</p>
-        <div class="product-card__bottom"><span class="product-card__price">990 ₽</span><a class="product-card__link" href="order.html?product=%D0%91%D1%83%D1%82%D1%8B%D0%BB%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%B2%D0%BE%D0%B4%D1%8B">Оставить заявку <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </article></div></section><section class="product-group" id="recovery"><div class="section-heading"><div><h2>Восстановление</h2><p class="section-heading__note">Аксессуары после тренировки</p></div><span class="product-group__count">1 товар</span></div><div class="product-grid"><article class="product-card">
-      <a class="product-card__media" href="order.html?product=%D0%9C%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%BD%D1%8B%D0%B9%20%D1%80%D0%BE%D0%BB%D0%BB"><img class="product-card__image" src="images/foam-roller.webp" alt="Чёрный массажный ролл" width="900" height="1200" loading="lazy" decoding="async"></a>
-      <div class="product-card__content">
-        <p class="product-card__category">Восстановление</p>
-        <h3 class="product-card__title"><a href="order.html?product=%D0%9C%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%BD%D1%8B%D0%B9%20%D1%80%D0%BE%D0%BB%D0%BB">Массажный ролл</a></h3>
-        <p class="product-card__description">Ролл для самомассажа после физической нагрузки.</p>
-        <div class="product-card__bottom"><span class="product-card__price">1 290 ₽</span><a class="product-card__link" href="order.html?product=%D0%9C%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%BD%D1%8B%D0%B9%20%D1%80%D0%BE%D0%BB%D0%BB">Оставить заявку <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </article></div></section></div></div></section>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="container">
     <div class="site-footer__main">
       <div class="site-footer__brand"><a class="logo logo--footer" href="index.html"><span class="logo__mark" aria-hidden="true">P</span><span class="logo__word">PULSE <small>SPORT LAB</small></span></a><p>Спортивная экипировка<br>для движения каждый день.</p></div>
       <nav class="site-footer__column" aria-label="Покупателям"><h2>Покупателям</h2><a href="guide.html">Подбор экипировки</a><a href="order.html">Оставить заявку</a><a href="contacts.html#faq">Частые вопросы</a></nav>
-      <nav class="site-footer__column" aria-label="Каталог"><h2>Каталог</h2><a href="catalog.html">Все товары</a><a href="catalog.html#run">Бег</a><a href="catalog.html#train">Тренировки</a><a href="catalog.html#outdoor">Активный отдых</a></nav>
+      <nav class="site-footer__column" aria-label="Каталог"><h2>Каталог</h2><a href="catalog.html">Все товары</a><a href="catalog.html?category=run">Бег</a><a href="catalog.html?category=train">Тренировки</a><a href="catalog.html?category=outdoor">Активный отдых</a></nav>
       <div class="site-footer__contact"><h2>Нужна помощь с выбором?</h2><p>Напишите нам через форму обратной связи.</p><a class="site-footer__contact-link" href="contacts.html">Контакты <span aria-hidden="true">↗</span></a></div>
     </div>
     <div class="site-footer__bottom"><span>© 2026 PULSE SPORT LAB</span><a href="#main-content">Наверх ↑</a></div>
   </div>
 </footer>
 <a class="back-to-top" href="#main-content" aria-label="Вернуться наверх">↑</a>
-<script src="js/main.js" defer></script>
+<script type="module" src="js/main.js"></script>
 </body>
 </html>
